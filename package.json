@@ -32,10 +32,10 @@
     "multer": "^2.2.0"
   },
   "devDependencies": {
-    "@electron-forge/cli": "^8.0.1",
-    "@electron-forge/maker-squirrel": "^8.0.1",
-    "electron": "^43.2.0",
-    "encoding": "0.1.13"
+    "@electron-forge/cli": "^8.1.2",
+    "@electron-forge/maker-squirrel": "^8.1.2",
+    "electron": "^43.10.1",
+    "encoding": "0.1.14"
   },
   "overrides": {
     "tar": "7.5.22",
